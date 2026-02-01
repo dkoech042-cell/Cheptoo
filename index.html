@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Be My Valentine ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 40px 30px;
+      border-radius: 20px;
+      max-width: 420px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+      backdrop-filter: blur(6px);
+    }
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 15px;
+    }
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+    .buttons {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+    }
+    button {
+      border: none;
+      padding: 12px 22px;
+      border-radius: 25px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .yes {
+      background: #ff2e63;
+      color: #fff;
+    }
+    .no {
+      background: #fff;
+      color: #ff2e63;
+    }
+    button:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      margin-top: 25px;
+      font-size: 0.85rem;
+      opacity: 0.9;
+    }
+    footer a {
+      color: #fff;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hey You ❤️</h1>
+    <p>
+      This Valentine’s Day, I decided to be brave.
+      I like you—your smile, your laugh, the way you make moments feel lighter.
+      So here’s my simple, honest question…
+    </p>
+    <h2>Will you be my Valentine? 💘</h2>
+    <div class="buttons">
+      <button class="yes" onclick="alert('Yaaay! ❤️ You just made my day 😍')">Yes 🥰</button>
+      <button class="no" onclick="alert('Okay… but you’re still amazing ❤️')">No 🙈</button>
+    </div>
+    <footer>
+      Made with ❤️ & a bit of code.<br />
+      View on <a href="https://github.com/" target="_blank">GitHub</a>
+    </footer>
+  </div>
+</body>
+</html>
